@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/Ella-Cafe/static/css/main.3794a6f0.css",
-    "main.js": "/Ella-Cafe/static/js/main.7f0e71f7.js",
+    "main.js": "/Ella-Cafe/static/js/main.6c54bab2.js",
     "static/js/453.47140e01.chunk.js": "/Ella-Cafe/static/js/453.47140e01.chunk.js",
     "static/media/cocktails.mp4": "/Ella-Cafe/static/media/cocktails.df6e578bdb85b080a8e2.mp4",
     "static/media/delivery.jpeg": "/Ella-Cafe/static/media/delivery.77fd7c909f5a30c1a547.jpeg",
@@ -68,11 +68,11 @@
     "static/media/breakfast4.jpg": "/Ella-Cafe/static/media/breakfast4.f243677072a78d9f0ce4.jpg",
     "index.html": "/Ella-Cafe/index.html",
     "main.3794a6f0.css.map": "/Ella-Cafe/static/css/main.3794a6f0.css.map",
-    "main.7f0e71f7.js.map": "/Ella-Cafe/static/js/main.7f0e71f7.js.map",
+    "main.6c54bab2.js.map": "/Ella-Cafe/static/js/main.6c54bab2.js.map",
     "453.47140e01.chunk.js.map": "/Ella-Cafe/static/js/453.47140e01.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.3794a6f0.css",
-    "static/js/main.7f0e71f7.js"
+    "static/js/main.6c54bab2.js"
   ]
 }
